@@ -3,6 +3,21 @@
     <channel>
         <title>Kioku</title>
         <item>
+            <title>0.8.1</title>
+            <pubDate>Thu, 03 Dec 2026 17:39:49 +0100</pubDate>
+            <link>https://github.com/shakeandspeak/scribe-updates/releases/tag/v0.8.1</link>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Kioku 0.8.1
+
+- Paired recording now uses Kioku’s own audio recorder on the Mac mini. Zoom joins the lesson as a muted participant. Kioku captures the voices from Zoom, saves the lesson in its library, and transcribes it on the mini.
+- Update both Macs. Allow Kioku to capture system audio on the mini if macOS asks. The two-Mac setup no longer requires a Zoom recording folder or Zoom recording privileges.
+]]></description>
+            <enclosure url="https://github.com/shakeandspeak/scribe-updates/releases/download/v0.8.1/Kioku-0.8.1.dmg" length="7616078" type="application/octet-stream" sparkle:edSignature="47tHrWQt6Fd2iMqIldKpNopDfE14i1RTEceW71Mp+sZsqhR4sH0W3gadxJeK+ADL+bOyLJ7eO7DYzw7kk3z1Ag=="/>
+        </item>
+        <item>
             <title>0.8.0</title>
             <pubDate>Thu, 03 Dec 2026 15:18:14 +0100</pubDate>
             <link>https://github.com/shakeandspeak/scribe-updates/releases/tag/v0.8.0</link>
@@ -68,22 +83,6 @@
 - A call found in a browser is named after the browser, not after one of its helper processes.
 ]]></description>
             <enclosure url="https://github.com/shakeandspeak/scribe-updates/releases/download/v0.7.7/Kioku-0.7.7.dmg" length="7660906" type="application/octet-stream" sparkle:edSignature="EGpdHSX2GO3D2FUNxS27WxXDAjfYzat1iKTFa3lsx0WU4eV+aEqLumFE2SjU+reAZgaBD08/KD9nALkkqLFTDg=="/>
-        </item>
-        <item>
-            <title>0.7.6</title>
-            <pubDate>Thu, 17 Sep 2026 11:02:43 +0300</pubDate>
-            <link>https://github.com/shakeandspeak/scribe-updates/releases/tag/v0.7.6</link>
-            <sparkle:version>30</sparkle:version>
-            <sparkle:shortVersionString>0.7.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Kioku 0.7.6
-
-- The floating recording pill is replaced by a notch island: a black bar flush with the top of the screen that wraps the notch, or stands in for one on Macs without a notch.
-- When a call starts, the island shows the app's icon and name with a Record button and an ×. Right-click the × for Never for that app.
-- While recording, the island carries the recording dot, a live timer, a level meter and Stop. Messages open the island downward instead of a separate pop-up.
-]]></description>
-            <enclosure url="https://github.com/shakeandspeak/scribe-updates/releases/download/v0.7.6/Kioku-0.7.6.dmg" length="7655075" type="application/octet-stream" sparkle:edSignature="9oHjryS195bexU5uzRukF3Sao0fa3VEUL/8l5eUrP72cATxthRYj3QftcbcDv7rcT4YQSCVhKypjow8Oy/JKCw=="/>
         </item>
     </channel>
 </rss>
